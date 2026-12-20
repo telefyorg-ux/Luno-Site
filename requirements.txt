@@ -1,0 +1,3 @@
+# Opcional: só é usado para gerar as fotos da demonstração (seed.py).
+# O servidor em si usa apenas a biblioteca padrão do Python.
+Pillow>=10.0
